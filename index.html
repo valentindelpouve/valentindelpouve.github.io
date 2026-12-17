@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delpouve Valentin – Portfolio BUT R&amp;T</title>
+<meta name="description" content="Portfolio de Delpouve Valentin, étudiant en BUT Réseaux et Télécommunications à l'Université d'Artois.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@400;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+<button class="theme-toggle" id="theme" aria-label="Changer de thème"><i class="bi bi-moon-stars"></i></button>
+
+<button class="header-toggle" id="toggle" aria-label="Menu"><i class="bi bi-list"></i></button>
+
+<header id="header" class="header">
+  <div class="profile-img"><div class="avatar" aria-hidden="true">VD</div></div>
+  <a href="#hero" class="sitename-link"><h1 class="sitename">Delpouve Valentin</h1></a>
+  <div class="tagline">BUT Réseaux &amp; Télécoms</div>
+
+  <div class="social-links">
+    <a href="#contact" title="LinkedIn – lien personnel à renseigner" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+    <a href="#portfolio" title="GitHub – lien personnel à renseigner" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+    <a href="https://strava.app.link/RA2yVdufw8b" title="Strava" target="_blank" rel="noopener"><i class="bi bi-bicycle"></i></a>
+    <a href="mailto:valentin.delpouve@outlook.fr" title="E-mail"><i class="bi bi-envelope"></i></a>
+  </div>
+
+  <nav id="navmenu" class="navmenu">
+    <ul>
+      <li><a href="#hero" class="active"><i class="bi bi-house"></i><span>Accueil</span></a></li>
+      <li><a href="#about"><i class="bi bi-person"></i><span>À propos</span></a></li>
+      <li><a href="#skills"><i class="bi bi-bar-chart"></i><span>Compétences</span></a></li>
+      <li><a href="#competences"><i class="bi bi-award"></i><span>5 compétences R&amp;T</span></a></li>
+      <li><a href="#resume"><i class="bi bi-file-earmark-text"></i><span>Parcours &amp; CV</span></a></li>
+      <li><a href="#portfolio"><i class="bi bi-images"></i><span>Projets</span></a></li>
+      <li><a href="#interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
+      <li><a href="#contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section id="hero" class="hero dark-background">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <canvas id="net"></canvas>
+    <div class="container">
+      <h2>Delpouve Valentin</h2>
+      <p>Je suis <span class="typed" id="typed">étudiant en R&amp;T</span><span class="cursor" aria-hidden="true"></span></p>
+      <div class="cta">
+        <a href="#portfolio" class="btn btn-primary"><i class="bi bi-images"></i> Voir mes projets</a>
+        <a href="#contact" class="btn btn-outline"><i class="bi bi-envelope"></i> Me contacter</a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"></div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>À propos</h2>
+        <p>Étudiant en première année de BUT Réseaux et Télécommunications, passionné par l'informatique, les réseaux et le sport.</p>
+      </div>
+      <div class="row" style="justify-content:center">
+        <div class="photo reveal left"><div class="avatar-sq" aria-hidden="true">VD</div></div>
+        <div class="content reveal right">
+          <h2>Futur technicien réseaux &amp; télécoms.</h2>
+          <p class="intro">Je construis mon avenir professionnel dans les métiers des réseaux, des télécommunications et de l'informatique, avec une alternance en vue pour les deux dernières années.</p>
+          <div class="cols">
+            <ul>
+              <li><i class="bi bi-chevron-right"></i><strong>Âge :</strong> <span>18 ans</span></li>
+              <li><i class="bi bi-chevron-right"></i><strong>Région :</strong> <span>Hauts-de-France</span></li>
+              <li><i class="bi bi-chevron-right"></i><strong>Pays :</strong> <span>France</span></li>
+            </ul>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i><strong>Formation :</strong> <span>BUT R&amp;T</span></li>
+              <li><i class="bi bi-chevron-right"></i><strong>Université :</strong> <span>Université d'Artois</span></li>
+              <li><i class="bi bi-chevron-right"></i><strong>Alternance :</strong> <span>Recherche en 2<sup>e</sup>/3<sup>e</sup> année</span></li>
+            </ul>
+          </div>
+          <p style="padding-top:14px">Rigoureux et organisé, j'aime apprendre en pratiquant : simulations de circuits et de câbles, mise en place d'un environnement de travail efficace, et dépassement de soi sur le vélo. Le cyclisme m'a appris la régularité, l'endurance et le sens de l'effort collectif en club.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="stats" class="light-background">
+    <div class="container">
+      <div class="grid">
+        <div class="stats-item reveal zoom"><i class="bi bi-mortarboard"></i><span class="num" data-count="1">0</span><p><strong>BUT R&amp;T</strong><span>Université d'Artois</span></p></div>
+        <div class="stats-item reveal zoom"><i class="bi bi-diagram-3"></i><span class="num" data-count="6">0</span><p><strong>Séances SAE103</strong><span>LTspice &amp; Simulink</span></p></div>
+        <div class="stats-item reveal zoom"><i class="bi bi-bicycle"></i><span class="num" data-count="2">0</span><p><strong>Disciplines</strong><span>Route &amp; VTT en club</span></p></div>
+        <div class="stats-item reveal zoom"><i class="bi bi-briefcase"></i><span class="num" data-count="2">0</span><p><strong>Années en alternance</strong><span>Objectif 2<sup>e</sup> &amp; 3<sup>e</sup> année</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Compétences</h2>
+        <p>Les domaines que je travaille pendant ma formation. Les niveaux sont indicatifs et évoluent avec mes projets.</p>
+      </div>
+      <div class="row reveal">
+        <div class="col">
+          <div class="skill-row"><div class="skill"><span>Réseaux (modèle OSI, TCP/IP)</span><i>70%</i></div><div class="bar"><div data-w="70"></div></div></div>
+          <div class="skill-row"><div class="skill"><span>Simulation de circuits (LTspice)</span><i>70%</i></div><div class="bar"><div data-w="70"></div></div></div>
+          <div class="skill-row"><div class="skill"><span>Simulink / MATLAB</span><i>55%</i></div><div class="bar"><div data-w="55"></div></div></div>
+        </div>
+        <div class="col">
+          <div class="skill-row"><div class="skill"><span>Systèmes &amp; Linux</span><i>60%</i></div><div class="bar"><div data-w="60"></div></div></div>
+          <div class="skill-row"><div class="skill"><span>Électronique &amp; signaux</span><i>60%</i></div><div class="bar"><div data-w="60"></div></div></div>
+          <div class="skill-row"><div class="skill"><span>HTML / CSS</span><i>50%</i></div><div class="bar"><div data-w="50"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Référentiel des 5 compétences BUT R&T -->
+  <section id="competences" class="light-background">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Les 5 compétences du BUT R&amp;T</h2>
+        <p>Exemples de liens entre le référentiel et mes travaux. Les descriptions sont volontairement limitées aux réalisations présentées dans ce portfolio.</p>
+      </div>
+      <div class="competency-grid">
+        <article class="competency-card reveal">
+          <span class="competency-number">01</span><h3>Administrer</h3>
+          <p>Découvrir les systèmes, les services et les principes d'administration d'une infrastructure.</p>
+          <p class="level-note">Compétence en cours d'acquisition</p>
+          <a class="project-link" href="#project-network">Projet réseau à documenter <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">02</span><h3>Connecter</h3>
+          <p>Comprendre les supports de transmission et étudier le comportement d'un câble coaxial.</p>
+          <p class="level-note">Travaux de SAE présentés</p>
+          <a class="project-link" href="#project-coax">SAE103 – câble coaxial <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">03</span><h3>Programmer</h3>
+          <p>Prendre en main des outils de simulation et représenter le fonctionnement de signaux ou systèmes.</p>
+          <p class="level-note">Travaux de simulation présentés</p>
+          <a class="project-link" href="#project-simulink">Modélisation Simulink <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">04</span><h3>Sécuriser</h3>
+          <p>Apprendre les principes de sécurité informatique et les bonnes pratiques de protection des systèmes.</p>
+          <p class="level-note">À illustrer avec un projet concret</p>
+          <a class="project-link" href="#project-network">Projet à compléter <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">05</span><h3>Surveiller</h3>
+          <p>Découvrir l'observation d'un système et l'analyse de ses indicateurs de fonctionnement.</p>
+          <p class="level-note">À illustrer avec un projet concret</p>
+          <a class="project-link" href="#project-network">Projet à compléter <i class="bi bi-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Resume -->
+  <section id="resume" class="light-background">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Parcours &amp; CV</h2>
+        <p>Mon parcours en quelques étapes. Le CV détaillé est disponible en téléchargement.</p>
+      </div>
+      <div class="row">
+        <div class="col reveal left">
+          <h3 class="resume-title">Formation</h3>
+          <div class="resume-item">
+            <h4>BUT Réseaux &amp; Télécommunications</h4>
+            <h5>En cours</h5>
+            <p><em>Université d'Artois, Hauts-de-France</em></p>
+            <ul>
+              <li>Réseaux, télécommunications, électronique et informatique</li>
+              <li>SAE : projets appliqués (simulation de câbles, bilans de liaison…)</li>
+            </ul>
+          </div>
+          <div class="resume-item">
+            <h4>Baccalauréat</h4>
+            <h5>Obtenu</h5>
+            <p><em>Mention assez bien</em></p>
+            <p><em>Spécialités :</em></p>
+            <ul>
+              <li>Numérique Sciences Informatiques (NSI)</li>
+              <li>Physique - Chimie</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col reveal right">
+          <h3 class="resume-title">Projet professionnel</h3>
+          <div class="resume-item">
+            <h4>Alternance – 2<sup>e</sup> &amp; 3<sup>e</sup> année</h4>
+            <h5>Recherche en cours</h5>
+            <p><em>Réseaux, télécoms, infrastructure, informatique</em></p>
+            <ul>
+              <li>Intégrer une entreprise pour allier théorie et pratique</li>
+              <li>Monter en compétences sur les infrastructures réseau</li>
+            </ul>
+          </div>
+          <div class="resume-item">
+            <h4>Engagement sportif</h4>
+            <h5>Club de cyclisme</h5>
+            <p><em>Vélo de route &amp; VTT</em></p>
+            <ul><li>Sorties régulières, endurance et esprit d'équipe</li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="cv-btn reveal">
+        <p class="cv-notice"><i class="bi bi-info-circle"></i> Le CV PDF sera ajouté ici dès qu'il sera prêt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Projets</h2>
+        <p>Une sélection de travaux réalisés pendant mon BUT et en dehors.</p>
+      </div>
+      <ul class="filters reveal" id="filters">
+        <li class="active" data-f="all">Tous</li>
+        <li data-f="rt">Réseaux &amp; Télécoms</li>
+        <li data-f="sim">Simulation</li>
+        <li data-f="sport">Sport</li>
+      </ul>
+      <div class="grid-projects">
+        <article class="card reveal zoom" id="project-coax" data-cat="rt sim">
+          <div class="thumb"><i class="bi bi-ethernet"></i></div>
+          <div class="body">
+            <h4>SAE103 – Bilan d'un câble coaxial</h4>
+            <p>Schéma équivalent d'un câble coaxial 75 Ω, réponse en fréquence et délai de propagation pour des longueurs de 5 m et 20 m.</p>
+            <div class="tags"><span>LTspice</span><span>Câble coaxial 75 Ω</span><span>Analyse fréquentielle</span></div>
+            <a class="project-link" href="#competences">Compétence liée : Connecter <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-simulink" data-cat="sim">
+          <div class="thumb t2"><i class="bi bi-activity"></i></div>
+          <div class="body">
+            <h4>Modélisation sous Simulink</h4>
+            <p>Modélisation et simulation de signaux et de chaînes de transmission dans le cadre des séances de SAE.</p>
+            <div class="tags"><span>Simulink</span><span>Signaux</span></div>
+            <a class="project-link" href="#competences">Compétence liée : Programmer <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-network" data-cat="rt">
+          <div class="thumb t3"><i class="bi bi-router"></i></div>
+          <div class="body">
+            <h4>Projet réseau – fiche à compléter</h4>
+            <p>Cette carte est un emplacement réservé. Remplace-la par un projet réellement réalisé en précisant le contexte, les étapes, les outils utilisés et les résultats obtenus.</p>
+            <div class="tags"><span>À documenter</span><span>Projet réel à ajouter</span></div>
+          </div>
+        </article>
+        <article class="card reveal zoom" data-cat="sport">
+          <div class="thumb t4"><i class="bi bi-bicycle"></i></div>
+          <div class="body">
+            <h4>Saison cyclisme en club</h4>
+            <p>Sorties route et VTT en club tout au long de l'année : endurance, régularité et vie d'équipe.</p>
+            <div class="tags"><span>Vélo de route</span><span>VTT</span><span>Club</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interests -->
+  <section id="interests" class="light-background">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Passions &amp; objectifs</h2>
+        <p>Ce qui me motive en dehors des cours comme dans mon avenir professionnel.</p>
+      </div>
+      <div class="cards3">
+        <div class="icon-box reveal zoom"><i class="bi bi-bicycle"></i><h4>Cyclisme</h4><p>Vélo de route et VTT en club : l'effort, le dépassement de soi et le plaisir de rouler en groupe.</p></div>
+        <div class="icon-box reveal zoom"><i class="bi bi-hdd-network"></i><h4>Réseaux &amp; télécoms</h4><p>Comprendre comment l'information circule, de la couche physique jusqu'aux applications.</p></div>
+        <div class="icon-box reveal zoom"><i class="bi bi-laptop"></i><h4>Organisation</h4><p>Un environnement de travail efficace et des méthodes claires pour réussir mes études.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Contact</h2>
+        <p>Une question, une opportunité d'alternance ou simplement envie d'échanger ? Écris-moi.</p>
+      </div>
+      <div class="row reveal">
+        <div class="col">
+          <div class="info-item"><i class="bi bi-geo-alt"></i><div><h3>Localisation</h3><p>Hauts-de-France, France</p></div></div>
+          <div class="info-item"><i class="bi bi-envelope"></i><div><h3>E-mail</h3><p><a href="mailto:valentin.delpouve@outlook.fr">valentin.delpouve@outlook.fr</a></p></div></div>
+          <div class="info-item"><i class="bi bi-linkedin"></i><div><h3>LinkedIn</h3><p><span>Profil LinkedIn à ajouter</span></p></div></div>
+        </div>
+        <div class="col">
+          <form class="form-box" id="form">
+            <input type="text" id="name" placeholder="Votre nom" required>
+            <input type="email" id="email" placeholder="Votre e-mail" required>
+            <input type="text" id="subject" placeholder="Sujet" required>
+            <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+            <button type="submit">Préparer le message e-mail</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> <strong>Delpouve Valentin</strong> – Portfolio BUT R&amp;T, Université d'Artois · <a href="#mentions-legales" class="legal-link" id="legal-open">Mentions légales</a></p>
+  </div>
+</footer>
+
+<dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-title">
+  <div class="legal-head">
+    <h2 id="legal-title">Mentions légales</h2>
+    <button type="button" class="legal-close" id="legal-close" aria-label="Fermer"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="legal-body">
+    <h3>1. Éditeur du site</h3>
+    <p>Ce site est un portfolio personnel, sans but commercial, édité par <strong>Delpouve Valentin</strong>, étudiant en BUT Réseaux &amp; Télécommunications à l'Université d'Artois.<br>
+    Directeur de la publication : Delpouve Valentin.<br>
+    Contact : <a href="mailto:valentin.delpouve@outlook.fr">valentin.delpouve@outlook.fr</a></p>
+
+    <h3>2. Hébergement</h3>
+    <p>Ce site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis – <a href="https://github.com" target="_blank" rel="noopener">github.com</a>.</p>
+
+    <h3>3. Statut du site</h3>
+    <p>Ce portfolio est un projet personnel et pédagogique. Il n'est pas un site officiel de l'Université d'Artois, qui n'est ni son éditeur ni responsable de son contenu.</p>
+
+    <h3>4. Propriété intellectuelle</h3>
+    <p>Les textes, la mise en page et le code de ce site sont la propriété de leur auteur, sauf mention contraire dans les crédits ci-dessous. Toute reproduction ou réutilisation sans autorisation préalable est interdite.</p>
+
+    <h3>5. Données personnelles et cookies</h3>
+    <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée sur un serveur. Le formulaire de contact n'envoie rien par lui-même : il ouvre votre application de messagerie avec un message pré-rempli, que vous êtes libre d'envoyer ou non. Le choix du thème clair ou sombre est enregistré uniquement dans votre navigateur, sans être transmis.</p>
+    <p>Les polices de caractères sont chargées depuis les serveurs de Google Fonts, qui peuvent recevoir votre adresse IP à cette occasion.</p>
+    <p>Si vous m'écrivez, vos informations (nom, adresse e-mail, message) ne servent qu'à vous répondre. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de ces données en écrivant à l'adresse de contact ci-dessus.</p>
+
+    <h3>6. Liens externes</h3>
+    <p>Ce site contient des liens vers des sites tiers (par exemple Strava). Leur contenu n'engage pas la responsabilité de l'éditeur.</p>
+
+    <h3>7. Responsabilité</h3>
+    <p>L'éditeur s'efforce de fournir des informations exactes et à jour, mais ne peut garantir l'absence d'erreurs. Les descriptions de compétences et de projets reflètent un parcours étudiant en cours de construction.</p>
+
+    <h3>8. Crédits</h3>
+    <ul>
+      <li>Icônes : <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener">Bootstrap Icons</a> (licence MIT).</li>
+      <li>Polices : <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google Fonts</a> – Roboto, Raleway et Poppins (licence SIL Open Font).</li>
+      <li>Mise en page inspirée du modèle iPortfolio de <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a>.</li>
+    </ul>
+    <p class="legal-date">Dernière mise à jour : décembre 2026.</p>
+  </div>
+</dialog>
+
+<div class="ride-lane" aria-hidden="true">
+  <div class="road"></div>
+  <div class="rider"><i class="bi bi-bicycle"></i></div>
+</div>
+
+<a href="#hero" class="scroll-top" id="top" aria-label="Haut de page"><i class="bi bi-arrow-up-short"></i></a>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
