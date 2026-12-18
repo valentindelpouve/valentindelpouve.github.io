@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmer – Ce site web – Delpouve Valentin</title>
+<meta name="description" content="SAE14 : se présenter sur Internet">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@400;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="trace">
+<div id="progress"></div>
+<div id="glow"></div>
+<button class="theme-toggle" id="theme" aria-label="Changer de thème"><i class="bi bi-moon-stars"></i></button>
+
+<button class="header-toggle" id="toggle" aria-label="Menu"><i class="bi bi-list"></i></button>
+
+<header id="header" class="header">
+  <div class="profile-img"><div class="avatar" aria-hidden="true">VD</div></div>
+  <a href="index.html" class="sitename-link"><h1 class="sitename">Delpouve Valentin</h1></a>
+  <div class="tagline">BUT Réseaux &amp; Télécoms</div>
+
+  <div class="social-links">
+    <a href="https://github.com/valentindelpouve" title="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+    <a href="https://strava.app.link/RA2yVdufw8b" title="Strava" target="_blank" rel="noopener"><i class="bi bi-bicycle"></i></a>
+    <a href="mailto:valentin.delpouve@outlook.fr" title="E-mail"><i class="bi bi-envelope"></i></a>
+  </div>
+
+  <nav id="navmenu" class="navmenu">
+    <ul>
+      <li><a href="index.html" data-section="hero"><i class="bi bi-house"></i><span>Accueil</span></a></li>
+      <li><a href="index.html#about" data-section="about"><i class="bi bi-person"></i><span>À propos</span></a></li>
+      <li><a href="cv.html"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
+      <li><a href="portfolio.html" class="active"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
+      <li><a href="projets.html"><i class="bi bi-images"></i><span>Projets</span></a></li>
+      <li><a href="index.html#interests" data-section="interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
+      <li><a href="index.html#contact" data-section="contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top-anchor">
+  <section class="page-hero dark-background">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> <a href="portfolio.html">Portfolio</a> <span>/</span> Programmer</p>
+      <h2>Programmer – Ce site web</h2>
+      <p class="sub">SAE14 : se présenter sur Internet</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="trace">
+        <div class="trace-chips"><span>Compétence : Programmer</span><span>Niveau 1 – BUT1</span><span>Contexte : SAE14</span><span>Langages : HTML, CSS, JavaScript</span></div>
+
+        <h3><i class="bi bi-info-circle"></i> Contexte</h3>
+        <p>La SAE14 « Se présenter sur Internet » demande de réaliser un site web responsive à partir d'un template Bootstrap adapté, avec un CV, un portfolio de compétences et des projets, hébergé sur GitHub Pages. Le site que vous consultez est le résultat de ce travail.</p>
+
+        <h3><i class="bi bi-folder2-open"></i> Organisation du site</h3>
+        <div class="trace-box table-wrap">
+          <table>
+            <thead><tr><th>Fichier</th><th>Rôle</th></tr></thead>
+            <tbody>
+              <tr><td>index.html, cv.html, portfolio.html, projets.html</td><td>Pages principales, avec le même menu et le même pied de page</td></tr>
+              <tr><td>competence-*.html</td><td>Pages de traces de chaque compétence</td></tr>
+              <tr><td>assets/css/style.css</td><td>Mise en forme, thèmes clair et sombre, affichage adapté aux écrans</td></tr>
+              <tr><td>assets/js/script.js</td><td>Menu mobile, thème, filtres des projets, fenêtre des mentions légales</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3><i class="bi bi-phone"></i> Trace 1 – Site responsive</h3>
+        <p>Trois affichages sont prévus : sur grand écran (à partir de 1200 px), le menu est fixe sur le côté ; sur écran moyen et petit, il devient un menu escamotable ouvert par un bouton, et les titres sont réduits sous 768 px.</p>
+
+        <h3><i class="bi bi-code-slash"></i> Trace 2 – JavaScript : thème clair / sombre</h3>
+        <pre><code>function setTheme(t){
+  document.body.setAttribute(&#x27;data-theme&#x27;, t);
+  themeBtn.firstElementChild.className = t === &#x27;dark&#x27; ? &#x27;bi bi-sun&#x27; : &#x27;bi bi-moon-stars&#x27;;
+  try{ localStorage.setItem(&#x27;theme&#x27;, t); }catch(e){}
+}</code></pre>
+        <p>Le choix du visiteur est mémorisé dans son navigateur.</p>
+
+        <h3><i class="bi bi-funnel"></i> Trace 3 – JavaScript : filtres des projets</h3>
+        <pre><code>filters.forEach(function(f){
+  f.addEventListener(&#x27;click&#x27;, function(){
+    filters.forEach(function(x){ x.classList.remove(&#x27;active&#x27;); });
+    f.classList.add(&#x27;active&#x27;);
+    var v = f.dataset.f;
+    cards.forEach(function(c){
+      c.classList.toggle(&#x27;hide&#x27;, v !== &#x27;all&#x27; &amp;&amp; c.dataset.cat.split(&#x27; &#x27;).indexOf(v) === -1);
+    });
+  });
+});</code></pre>
+
+        <h3><i class="bi bi-git"></i> Trace 4 – Mise en ligne avec git et GitHub Pages</h3>
+        <pre><code>git clone https://github.com/valentindelpouve/valentindelpouve.github.io.git
+cd valentindelpouve.github.io
+git add -A
+git commit -m &quot;Ajout du site&quot;
+git push</code></pre>
+
+        <h3><i class="bi bi-patch-check-fill"></i> Complément – Python Essentials 1</h3>
+        <div class="trace-box cert-mini">
+          <img src="assets/img/badge-python-essentials-1.png" alt="Badge Cisco Networking Academy – Python Essentials 1" width="96" height="96">
+          <div>
+            <p>Formation hors SAE, suivie avec Cisco Networking Academy (attestation de décembre 2026) : conception, développement et débogage de programmes simples en Python 3, raisonnement algorithmique.</p>
+            <a class="project-link" href="assets/certifications/python-essentials-1.pdf" target="_blank" rel="noopener">Voir l'attestation (PDF) <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <h3><i class="bi bi-list-check"></i> Apprentissages critiques associés</h3>
+        <ul class="ac-list"><li><i class="bi bi-check2-circle"></i> Structurer et mettre en forme des pages avec HTML et CSS en respectant les recommandations du W3C.</li><li><i class="bi bi-check2-circle"></i> Écrire des scripts JavaScript simples pour rendre un site interactif.</li><li><i class="bi bi-check2-circle"></i> Utiliser un outil de gestion de versions (git) et un hébergement web.</li><li><i class="bi bi-check2-circle"></i> Tester l'affichage sur plusieurs tailles d'écran.</li></ul>
+
+        <h3><i class="bi bi-chat-square-text"></i> Bilan</h3>
+        <p>J'ai découvert la construction complète d'un site, de la structure des pages à sa mise en ligne, et appris à organiser un code lisible en plusieurs fichiers.</p>
+
+        <div class="trace-nav">
+          <a class="btn" href="portfolio.html"><i class="bi bi-arrow-left"></i> Retour au portfolio</a>
+          <a class="btn" href="projets.html">Voir les projets <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> <strong>Delpouve Valentin</strong> – Portfolio BUT R&amp;T, Université d'Artois · <a href="#mentions-legales" class="legal-link" id="legal-open">Mentions légales et crédits</a></p>
+  </div>
+</footer>
+
+<div id="mentions-legales"></div>
+<dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-title">
+  <div class="legal-head">
+    <h2 id="legal-title">Mentions légales et crédits</h2>
+    <button type="button" class="legal-close" id="legal-close" aria-label="Fermer"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="legal-body">
+    <h3>1. Éditeur du site</h3>
+    <p>Ce site est un portfolio personnel, sans but commercial, édité par <strong>Delpouve Valentin</strong>, étudiant en BUT Réseaux &amp; Télécommunications à l'Université d'Artois.<br>
+    Directeur de la publication : Delpouve Valentin.<br>
+    Contact : <a href="mailto:valentin.delpouve@outlook.fr">valentin.delpouve@outlook.fr</a></p>
+
+    <h3>2. Hébergement</h3>
+    <p>Ce site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis – <a href="https://github.com" target="_blank" rel="noopener">github.com</a>.</p>
+
+    <h3>3. Objet et statut du site</h3>
+    <p>Ce site a été réalisé dans le cadre de la SAE14 « Se présenter sur Internet » du BUT Réseaux &amp; Télécommunications (IUT de Béthune, Université d'Artois). Il a pour but de me présenter, de présenter mon CV, mon portfolio de compétences et mes projets.</p>
+    <p>Il n'est pas un site officiel de l'Université d'Artois, qui n'est ni son éditeur ni responsable de son contenu.</p>
+
+    <h3>4. Propriété intellectuelle</h3>
+    <p>Les textes, la mise en page et le code de ce site sont la propriété de leur auteur, sauf mention contraire dans les crédits ci-dessous. Toute reproduction ou réutilisation sans autorisation préalable est interdite.</p>
+
+    <h3>5. Données personnelles et cookies</h3>
+    <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée sur un serveur. Le formulaire de contact n'envoie rien par lui-même : il ouvre votre application de messagerie avec un message pré-rempli, que vous êtes libre d'envoyer ou non. Le choix du thème clair ou sombre est enregistré uniquement dans votre navigateur, sans être transmis.</p>
+    <p>Les polices de caractères sont chargées depuis les serveurs de Google Fonts, qui peuvent recevoir votre adresse IP à cette occasion.</p>
+    <p>Si vous m'écrivez, vos informations (nom, adresse e-mail, message) ne servent qu'à vous répondre. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de ces données en écrivant à l'adresse de contact ci-dessus.</p>
+
+    <h3>6. Liens externes</h3>
+    <p>Ce site contient des liens vers des sites tiers (par exemple Strava). Leur contenu n'engage pas la responsabilité de l'éditeur.</p>
+
+    <h3>7. Responsabilité</h3>
+    <p>L'éditeur s'efforce de fournir des informations exactes et à jour, mais ne peut garantir l'absence d'erreurs. Les descriptions de compétences et de projets reflètent un parcours étudiant en cours de construction.</p>
+
+    <h3>8. Crédits</h3>
+    <ul>
+      <li>Template : « iPortfolio » de <a href="https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/" target="_blank" rel="noopener">BootstrapMade</a> (template Bootstrap), adapté et personnalisé : pages, couleurs, animations, mode sombre et contenus.</li>
+      <li>Icônes : <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener">Bootstrap Icons</a> (licence MIT).</li>
+      <li>Polices : <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google Fonts</a> – Roboto, Raleway et Poppins (licence SIL Open Font).</li>
+      <li>Visuels : le monogramme « VD », le favicon et le schéma du câble coaxial ont été créés pour ce site. Le badge « Python Essentials 1 » est la propriété de Cisco Networking Academy / OpenEDG Python Institute.</li>
+      <li>Ce site ne contient aucune autre image provenant d'un tiers.</li>
+    </ul>
+    <p class="legal-date">Dernière mise à jour : décembre 2026.</p>
+  </div>
+</dialog>
+
+<div class="ride-lane" aria-hidden="true">
+  <div class="road"></div>
+  <div class="rider"><i class="bi bi-bicycle"></i></div>
+</div>
+
+<a href="#top-anchor" class="scroll-top" id="top" aria-label="Haut de page"><i class="bi bi-arrow-up-short"></i></a>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

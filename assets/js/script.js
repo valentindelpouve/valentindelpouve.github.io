@@ -26,7 +26,7 @@
     j += del ? -1 : 1;
     setTimeout(tick, del ? 40 : 80);
   }
-  if(!reduce){ j = 0; el.textContent = ''; tick(); }
+  if(el && !reduce){ j = 0; el.textContent = ''; tick(); }
 
   // Apparition + compteurs + barres
   function count(n){
@@ -58,20 +58,23 @@
     });
   });
 
-  // Lien actif au scroll + bouton haut de page
+  // Lien actif au scroll (page d'accueil) + bouton haut de page
   var links = Array.prototype.slice.call(document.querySelectorAll('#navmenu a'));
-  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var secs = links.map(function(a){ var id = a.getAttribute('data-section'); return id ? document.getElementById(id) : null; });
   var top = document.getElementById('top');
+  var isIndex = document.body.getAttribute('data-page') === 'index';
   function spy(){
-    var y = window.scrollY + window.innerHeight/3, cur = 0;
-    secs.forEach(function(s, k){ if(s && s.offsetTop <= y) cur = k; });
-    links.forEach(function(a, k){ a.classList.toggle('active', k === cur); });
+    if(isIndex){
+      var y = window.scrollY + window.innerHeight/3, cur = 0;
+      secs.forEach(function(s, k){ if(s && s.offsetTop <= y) cur = k; });
+      links.forEach(function(a, k){ a.classList.toggle('active', k === cur); });
+    }
     top.classList.toggle('active', window.scrollY > 300);
   }
   window.addEventListener('scroll', spy, {passive:true}); spy();
 
   // Formulaire : ouvre le client mail (site statique, pas de serveur)
-  document.getElementById('form').addEventListener('submit', function(e){
+  var fm = document.getElementById('form'); if(fm) fm.addEventListener('submit', function(e){
     e.preventDefault();
     var n = document.getElementById('name').value, m = document.getElementById('email').value,
         s = document.getElementById('subject').value, b = document.getElementById('message').value;
@@ -101,7 +104,8 @@
   setTheme(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
   themeBtn.addEventListener('click', function(){ setTheme(document.body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
 
-  // Réseau de nœuds animé (hero)
+  // Réseau de nœuds animé (hero, page d'accueil)
+  if(document.getElementById('net')){
   var cv = document.getElementById('net'), ctx = cv.getContext('2d'), nodes = [], mouse = {x:-999,y:-999}, W, H, raf;
   function size(){
     var r = cv.parentElement.getBoundingClientRect(), d = window.devicePixelRatio || 1;
@@ -133,6 +137,7 @@
   if(!reduce){
     new IntersectionObserver(function(en){ if(en[0].isIntersecting){ if(!raf) draw(); } else { cancelAnimationFrame(raf); raf = 0; } }).observe(heroEl);
   } else { draw(); cancelAnimationFrame(raf); }
+  }
 
   // Cartes : inclinaison 3D + spot lumineux
   document.querySelectorAll('.card').forEach(function(c){
@@ -165,4 +170,20 @@
   lm.addEventListener('click', function(e){ if(e.target === lm) closeLegal(); });
   lm.addEventListener('close', function(){ document.body.classList.remove('modal-open'); });
   if(location.hash === '#mentions-legales') openLegal();
+
+  // Impression du CV
+  var pb = document.getElementById('print-cv');
+  if(pb) pb.addEventListener('click', function(){ window.print(); });
+
+  // Captures : on masque celles dont le fichier image n'existe pas
+  function checkCaps(){
+    document.querySelectorAll('.caps').forEach(function(box){
+      box.querySelectorAll('img').forEach(function(img){
+        if(img.complete && img.naturalWidth === 0){ img.closest('figure').remove(); }
+      });
+      if(!box.querySelector('figure')) box.remove();
+    });
+  }
+  document.querySelectorAll('.caps img').forEach(function(img){ img.addEventListener('error', checkCaps); });
+  window.addEventListener('load', checkCaps);
 })();

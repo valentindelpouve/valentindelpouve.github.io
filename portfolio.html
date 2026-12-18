@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Delpouve Valentin</title>
+<meta name="description" content="Portfolio des compétences Administrer, Connecter et Programmer du BUT R&amp;T (BUT1).">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@400;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="portfolio">
+<div id="progress"></div>
+<div id="glow"></div>
+<button class="theme-toggle" id="theme" aria-label="Changer de thème"><i class="bi bi-moon-stars"></i></button>
+
+<button class="header-toggle" id="toggle" aria-label="Menu"><i class="bi bi-list"></i></button>
+
+<header id="header" class="header">
+  <div class="profile-img"><div class="avatar" aria-hidden="true">VD</div></div>
+  <a href="index.html" class="sitename-link"><h1 class="sitename">Delpouve Valentin</h1></a>
+  <div class="tagline">BUT Réseaux &amp; Télécoms</div>
+
+  <div class="social-links">
+    <a href="https://github.com/valentindelpouve" title="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+    <a href="https://strava.app.link/RA2yVdufw8b" title="Strava" target="_blank" rel="noopener"><i class="bi bi-bicycle"></i></a>
+    <a href="mailto:valentin.delpouve@outlook.fr" title="E-mail"><i class="bi bi-envelope"></i></a>
+  </div>
+
+  <nav id="navmenu" class="navmenu">
+    <ul>
+      <li><a href="index.html" data-section="hero"><i class="bi bi-house"></i><span>Accueil</span></a></li>
+      <li><a href="index.html#about" data-section="about"><i class="bi bi-person"></i><span>À propos</span></a></li>
+      <li><a href="cv.html"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
+      <li><a href="portfolio.html" class="active"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
+      <li><a href="projets.html"><i class="bi bi-images"></i><span>Projets</span></a></li>
+      <li><a href="index.html#interests" data-section="interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
+      <li><a href="index.html#contact" data-section="contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top-anchor">
+  <section class="page-hero dark-background">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> Portfolio</p>
+      <h2>Portfolio de compétences</h2>
+      <p class="sub">Les trois compétences du programme national R&amp;T travaillées en BUT1</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Administrer · Connecter · Programmer</h2>
+        <p>Chaque compétence renvoie vers une page de traces : contexte, travail réalisé, extraits ou schémas, et apprentissages critiques associés.</p>
+      </div>
+      <div class="competency-grid">
+        <article class="competency-card reveal">
+          <span class="competency-number">01</span><h3>Administrer</h3>
+          <p>Installer, configurer et vérifier des services et des équipements d'une infrastructure réseau.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-administrer.html">Trace : TP R101 – services réseau <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">02</span><h3>Connecter</h3>
+          <p>Comprendre et caractériser les supports de transmission pour relier des équipements et des réseaux.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-connecter.html">Trace : SAE103 – câble coaxial <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">03</span><h3>Programmer</h3>
+          <p>Créer des outils et des pages web à l'aide de langages de programmation et de description.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-programmer.html">Trace : SAE14 – ce site web <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+      </div>
+      <p class="level-note reveal" style="text-align:center;margin-top:26px">Les compétences Sécuriser et Surveiller seront travaillées en BUT2 et BUT3.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> <strong>Delpouve Valentin</strong> – Portfolio BUT R&amp;T, Université d'Artois · <a href="#mentions-legales" class="legal-link" id="legal-open">Mentions légales et crédits</a></p>
+  </div>
+</footer>
+
+<div id="mentions-legales"></div>
+<dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-title">
+  <div class="legal-head">
+    <h2 id="legal-title">Mentions légales et crédits</h2>
+    <button type="button" class="legal-close" id="legal-close" aria-label="Fermer"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="legal-body">
+    <h3>1. Éditeur du site</h3>
+    <p>Ce site est un portfolio personnel, sans but commercial, édité par <strong>Delpouve Valentin</strong>, étudiant en BUT Réseaux &amp; Télécommunications à l'Université d'Artois.<br>
+    Directeur de la publication : Delpouve Valentin.<br>
+    Contact : <a href="mailto:valentin.delpouve@outlook.fr">valentin.delpouve@outlook.fr</a></p>
+
+    <h3>2. Hébergement</h3>
+    <p>Ce site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis – <a href="https://github.com" target="_blank" rel="noopener">github.com</a>.</p>
+
+    <h3>3. Objet et statut du site</h3>
+    <p>Ce site a été réalisé dans le cadre de la SAE14 « Se présenter sur Internet » du BUT Réseaux &amp; Télécommunications (IUT de Béthune, Université d'Artois). Il a pour but de me présenter, de présenter mon CV, mon portfolio de compétences et mes projets.</p>
+    <p>Il n'est pas un site officiel de l'Université d'Artois, qui n'est ni son éditeur ni responsable de son contenu.</p>
+
+    <h3>4. Propriété intellectuelle</h3>
+    <p>Les textes, la mise en page et le code de ce site sont la propriété de leur auteur, sauf mention contraire dans les crédits ci-dessous. Toute reproduction ou réutilisation sans autorisation préalable est interdite.</p>
+
+    <h3>5. Données personnelles et cookies</h3>
+    <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée sur un serveur. Le formulaire de contact n'envoie rien par lui-même : il ouvre votre application de messagerie avec un message pré-rempli, que vous êtes libre d'envoyer ou non. Le choix du thème clair ou sombre est enregistré uniquement dans votre navigateur, sans être transmis.</p>
+    <p>Les polices de caractères sont chargées depuis les serveurs de Google Fonts, qui peuvent recevoir votre adresse IP à cette occasion.</p>
+    <p>Si vous m'écrivez, vos informations (nom, adresse e-mail, message) ne servent qu'à vous répondre. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de ces données en écrivant à l'adresse de contact ci-dessus.</p>
+
+    <h3>6. Liens externes</h3>
+    <p>Ce site contient des liens vers des sites tiers (par exemple Strava). Leur contenu n'engage pas la responsabilité de l'éditeur.</p>
+
+    <h3>7. Responsabilité</h3>
+    <p>L'éditeur s'efforce de fournir des informations exactes et à jour, mais ne peut garantir l'absence d'erreurs. Les descriptions de compétences et de projets reflètent un parcours étudiant en cours de construction.</p>
+
+    <h3>8. Crédits</h3>
+    <ul>
+      <li>Template : « iPortfolio » de <a href="https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/" target="_blank" rel="noopener">BootstrapMade</a> (template Bootstrap), adapté et personnalisé : pages, couleurs, animations, mode sombre et contenus.</li>
+      <li>Icônes : <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener">Bootstrap Icons</a> (licence MIT).</li>
+      <li>Polices : <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google Fonts</a> – Roboto, Raleway et Poppins (licence SIL Open Font).</li>
+      <li>Visuels : le monogramme « VD », le favicon et le schéma du câble coaxial ont été créés pour ce site. Le badge « Python Essentials 1 » est la propriété de Cisco Networking Academy / OpenEDG Python Institute.</li>
+      <li>Ce site ne contient aucune autre image provenant d'un tiers.</li>
+    </ul>
+    <p class="legal-date">Dernière mise à jour : décembre 2026.</p>
+  </div>
+</dialog>
+
+<div class="ride-lane" aria-hidden="true">
+  <div class="road"></div>
+  <div class="rider"><i class="bi bi-bicycle"></i></div>
+</div>
+
+<a href="#top-anchor" class="scroll-top" id="top" aria-label="Haut de page"><i class="bi bi-arrow-up-short"></i></a>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
