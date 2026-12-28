@@ -309,7 +309,7 @@ footer{position:relative;overflow:hidden;padding-bottom:56px}
 .project-link:hover i{transform:translateX(4px)}
 .cv-notice{display:inline-block;padding:12px 18px;border:1px dashed var(--accent-color);border-radius:10px;color:var(--default-color)}
 #project-coax,#project-simulink,#project-network{scroll-margin-top:24px}
-@media(max-width:600px){.competency-card,body[data-theme="dark"] .competency-card,body[data-theme="dark"] 
+@media(max-width:600px){.competency-card{padding:18px}}
 /* Mentions légales : lien discret + fenêtre modale */
 footer .legal-link{color:inherit;font-size:12px;opacity:.55;text-decoration:underline;text-underline-offset:3px;margin-left:6px;transition:opacity .3s}
 footer .legal-link:hover{opacity:1;color:var(--accent-color)}
@@ -357,7 +357,7 @@ body[data-theme="dark"] .cert-tag{color:#7be0ff}
 
 /* CV */
 .cv-section{padding-top:40px}
-.cv-actions{display:flex;justify-content:flex-end;margin-bottom:18px}
+.cv-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px;margin-bottom:18px}
 .cv-actions .btn{color:var(--accent-color)}
 .cv-actions .btn:hover,.trace-nav .btn:hover{background:var(--accent-color);color:#fff}
 .cv{display:grid;grid-template-columns:300px 1fr;border-radius:14px;overflow:hidden;background:var(--surface-color);box-shadow:0 10px 36px rgba(5,13,24,.14)}
@@ -431,3 +431,17 @@ body[data-theme="dark"] .trace-chips span{color:#7be0ff}
   .cv-main h3{background:#b9d6ec!important;color:#1f3a5f!important}
   .cv-main{padding:20px}.cv-side{padding:22px 18px}
 }
+
+/* Bouton de téléchargement du CV : texte lisible sur fond bleu */
+.cv-actions .btn-primary,.cv-actions .btn-primary:hover{color:#fff}
+.cv-actions .btn-primary:hover{opacity:.88}
+
+/* Thème : corrections */
+:root{color-scheme:light}
+body[data-theme="dark"]{color-scheme:dark}
+button.btn{background:transparent;font-family:var(--nav-font);cursor:pointer;color:var(--accent-color)}
+button.btn:hover{background:var(--accent-color);color:#fff}
+body[data-theme="dark"] .trace pre{background:#070d18;border:1px solid #1d2d45}
+body[data-theme="dark"] .cv{box-shadow:0 10px 36px rgba(0,0,0,.4)}
+
+@media(max-width:600px){.cv-actions{justify-content:center}}
