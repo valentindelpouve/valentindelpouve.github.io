@@ -13,6 +13,7 @@
 <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body data-page="index">
+<script>(function(){try{var t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.body.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
 <div id="progress"></div>
 <div id="glow"></div>
 <button class="theme-toggle" id="theme" aria-label="Changer de thème"><i class="bi bi-moon-stars"></i></button>
@@ -32,13 +33,14 @@
 
   <nav id="navmenu" class="navmenu">
     <ul>
-      <li><a href="index.html" class="active" data-section="hero"><i class="bi bi-house"></i><span>Accueil</span></a></li>
-      <li><a href="index.html#about" data-section="about"><i class="bi bi-person"></i><span>À propos</span></a></li>
-      <li><a href="cv.html"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
-      <li><a href="portfolio.html"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
-      <li><a href="projets.html"><i class="bi bi-images"></i><span>Projets</span></a></li>
-      <li><a href="index.html#interests" data-section="interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
-      <li><a href="index.html#contact" data-section="contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
+      <li><a href="#hero" class="active" data-section="hero"><i class="bi bi-house"></i><span>Accueil</span></a></li>
+      <li><a href="#about" data-section="about"><i class="bi bi-person"></i><span>À propos</span></a></li>
+      <li><a href="#skills" data-section="skills"><i class="bi bi-bar-chart"></i><span>Compétences</span></a></li>
+      <li><a href="#cv" data-section="cv"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
+      <li><a href="#portfolio" data-section="portfolio"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
+      <li><a href="#projets" data-section="projets"><i class="bi bi-images"></i><span>Projets</span></a></li>
+      <li><a href="#interests" data-section="interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
+      <li><a href="#contact" data-section="contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
     </ul>
   </nav>
 </header>
@@ -53,8 +55,8 @@
       <h2>Delpouve Valentin</h2>
       <p>Je suis <span class="typed" id="typed">étudiant en R&amp;T</span><span class="cursor" aria-hidden="true"></span></p>
       <div class="cta">
-        <a href="projets.html" class="btn btn-primary"><i class="bi bi-images"></i> Voir mes projets</a>
-        <a href="cv.html" class="btn btn-outline"><i class="bi bi-file-earmark-text"></i> Mon CV</a>
+        <a href="#projets" class="btn btn-primary"><i class="bi bi-images"></i> Voir mes projets</a>
+        <a href="#cv" class="btn btn-outline"><i class="bi bi-file-earmark-text"></i> Mon CV</a>
         <a href="#contact" class="btn btn-outline"><i class="bi bi-envelope"></i> Me contacter</a>
       </div>
     </div>
@@ -137,8 +139,185 @@
     </div>
   </section>
 
+
+  <section id="cv" class="light-background">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>CV</h2>
+        <p>Alternance – Administrateur réseaux. Mon CV est visible ci-dessous et téléchargeable en PDF.</p>
+      </div>
+      <div class="cv-actions">
+        <a class="btn btn-primary" href="assets/cv/Valentin-Delpouve-CV-alternance.pdf" download><i class="bi bi-download"></i> Télécharger mon CV (PDF)</a>
+        <button type="button" class="btn" id="print-cv"><i class="bi bi-printer"></i> Imprimer</button>
+      </div>
+      <article class="cv reveal">
+        <aside class="cv-side">
+          <div class="cv-avatar" aria-hidden="true">VD</div>
+          <h2 class="cv-name">DELPOUVE <span>Valentin</span></h2>
+          <p class="cv-age">18 ans</p>
+          <p class="cv-goal">Alternance – Administrateur réseaux</p>
+
+          <h3><i class="bi bi-person-lines-fill"></i> Coordonnées</h3>
+          <ul class="cv-list">
+            <li><i class="bi bi-envelope"></i> <a href="mailto:valentin.delpouve@outlook.fr">valentin.delpouve@outlook.fr</a></li>
+            <li><i class="bi bi-geo-alt"></i> Hauts-de-France</li>
+            <li><i class="bi bi-github"></i> <a href="https://github.com/valentindelpouve" target="_blank" rel="noopener">github.com/valentindelpouve</a></li>
+            <li><i class="bi bi-car-front"></i> Permis B + véhicule</li>
+          </ul>
+
+          <h3><i class="bi bi-stars"></i> Compétences personnelles</h3>
+          <ul class="cv-list plain"><li>Autonome</li><li>Organisé</li><li>Esprit d'équipe</li><li>Sérieux</li></ul>
+
+          <h3><i class="bi bi-translate"></i> Langues</h3>
+          <ul class="cv-list plain"><li>Anglais : B1</li><li>Espagnol : niveau scolaire</li><li>Latin : niveau collège</li></ul>
+        </aside>
+
+        <div class="cv-main">
+          <div class="cv-block">
+            <h3>Profil et objectif</h3>
+            <p>Étudiant en BUT Réseaux et Télécommunications, je recherche une alternance en administration réseaux pour ma 2<sup>e</sup>/3<sup>e</sup> année. Passionné d'informatique, je m'appuie sur ma formation en réseaux, mes bases en Python et mes stages pour être autonome, organisé et sérieux en entreprise.</p>
+          </div>
+
+          <div class="cv-block">
+            <h3>Compétences informatiques</h3>
+            <ul class="cv-bullets strong">
+              <li>Python</li>
+              <li>Réseaux (adressage IP, DHCP, DNS, routage)</li>
+              <li>Cisco Packet Tracer, Wireshark</li>
+              <li>Linux (ligne de commande)</li>
+              <li>Maintenance et formatage de PC</li>
+            </ul>
+          </div>
+
+          <div class="cv-block">
+            <h3><i class="bi bi-mortarboard"></i> Formation</h3>
+            <div class="cv-entry"><p><span class="year">2026</span> – <strong>BUT Réseaux et Télécommunications (R&amp;T)</strong></p><ul class="cv-bullets"><li>IUT de Béthune – Université d'Artois</li></ul></div>
+            <div class="cv-entry"><p><span class="year">2026</span> – <strong>BACCALAURÉAT GÉNÉRAL</strong></p><ul class="cv-bullets"><li>Spécialités NSI et Physique-Chimie</li><li>Mention Assez bien</li><li>Lycée Anatole France – Lillers</li></ul></div>
+            <div class="cv-entry"><p><span class="year">2023</span> – <strong>DIPLÔME NATIONAL DU BREVET</strong></p><ul class="cv-bullets"><li>Mention Bien</li><li>Collège Léo Lagrange – Lillers</li></ul></div>
+          </div>
+
+          <div class="cv-block">
+            <h3><i class="bi bi-briefcase"></i> Expérience professionnelle</h3>
+            <div class="cv-entry"><p><strong>Stage de 3<sup>e</sup> – Informatique</strong></p><ul class="cv-bullets"><li>Réparation d'ordinateurs</li><li>Formatage de disques</li></ul></div>
+            <div class="cv-entry"><p><strong>Stage de 2<sup>nde</sup> – Commerce</strong></p><ul class="cv-bullets"><li>Rangement et mise en rayon</li><li>Gestion des stocks</li></ul></div>
+          </div>
+
+          <div class="cv-block">
+            <h3><i class="bi bi-patch-check"></i> Certifications</h3>
+            <ul class="cv-bullets"><li>Python 1 – <a href="assets/certifications/python-essentials-1.pdf" target="_blank" rel="noopener">Python Essentials 1</a>, Cisco Networking Academy (décembre 2026)</li></ul>
+          </div>
+
+          <div class="cv-block">
+            <h3>Centres d'intérêt</h3>
+            <ul class="cv-bullets"><li>Cyclisme en club <i class="bi bi-bicycle"></i></li><li>Informatique</li></ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Portfolio de compétences</h2>
+        <p>Les trois compétences du programme national R&amp;T travaillées en BUT1. Chaque compétence renvoie vers une page de traces : contexte, travail réalisé, extraits ou schémas, et apprentissages critiques associés.</p>
+      </div>
+      <div class="competency-grid">
+        <article class="competency-card reveal">
+          <span class="competency-number">01</span><h3>Administrer</h3>
+          <p>Installer, configurer et vérifier des services et des équipements d'une infrastructure réseau.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-administrer.html">Trace : TP R101 – services réseau <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">02</span><h3>Connecter</h3>
+          <p>Comprendre et caractériser les supports de transmission pour relier des équipements et des réseaux.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-connecter.html">Trace : SAE103 – câble coaxial <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+        <article class="competency-card reveal">
+          <span class="competency-number">03</span><h3>Programmer</h3>
+          <p>Créer des outils et des pages web à l'aide de langages de programmation et de description.</p>
+          <p class="level-note">Niveau 1 – BUT1</p>
+          <a class="project-link" href="competence-programmer.html">Trace : SAE14 – ce site web <i class="bi bi-arrow-right"></i></a><br>
+        </article>
+      </div>
+      <p class="level-note reveal" style="text-align:center;margin-top:26px">Les compétences Sécuriser et Surveiller seront travaillées en BUT2 et BUT3.</p>
+    </div>
+  </section>
+
+  <section id="projets" class="light-background">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Projets</h2>
+        <p>Une sélection de travaux réalisés pendant mon BUT et en dehors.</p>
+      </div>
+      <ul class="filters reveal" id="filters">
+        <li class="active" data-f="all">Tous</li>
+        <li data-f="rt">Réseaux &amp; Télécoms</li>
+        <li data-f="sim">Simulation</li>
+        <li data-f="code">Programmation</li>
+        <li data-f="sport">Sport</li>
+      </ul>
+      <div class="grid-projects">
+        <article class="card reveal zoom" id="project-coax" data-cat="rt sim">
+          <div class="thumb"><i class="bi bi-ethernet"></i></div>
+          <div class="body">
+            <h4>SAE103 – Bilan d'un câble coaxial</h4>
+            <p>Schéma équivalent d'un câble coaxial 75 Ω, réponse en fréquence et délai de propagation pour des longueurs de 5 m et 20 m.</p>
+            <div class="tags"><span>LTspice</span><span>Câble coaxial 75 Ω</span><span>Analyse fréquentielle</span></div>
+            <a class="project-link" href="competence-connecter.html">Compétence liée : Connecter <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-simulink" data-cat="sim">
+          <div class="thumb t2"><i class="bi bi-activity"></i></div>
+          <div class="body">
+            <h4>Modélisation sous Simulink</h4>
+            <p>Modélisation et simulation de signaux et de chaînes de transmission dans le cadre des séances de SAE.</p>
+            <div class="tags"><span>Simulink</span><span>Signaux</span></div>
+            <a class="project-link" href="competence-connecter.html">Compétence liée : Connecter <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-network" data-cat="rt">
+          <div class="thumb t3"><i class="bi bi-router"></i></div>
+          <div class="body">
+            <h4>TP R101 – Services réseau</h4>
+            <p>Mise en place d'un réseau local avec des machines virtuelles Ubuntu et Windows : DHCP, DNS, routeur et proxy configurés en console.</p>
+            <div class="tags"><span>DHCP</span><span>DNS</span><span>Ubuntu / Windows</span></div>
+            <a class="project-link" href="competence-administrer.html">Compétence liée : Administrer <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-site" data-cat="code">
+          <div class="thumb"><i class="bi bi-code-slash"></i></div>
+          <div class="body">
+            <h4>SAE14 – Ce site web</h4>
+            <p>Réalisation d'un site responsive en HTML, CSS et JavaScript à partir d'un template Bootstrap adapté, hébergé sur GitHub Pages.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span></div>
+            <a class="project-link" href="competence-programmer.html">Compétence liée : Programmer <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" id="project-python" data-cat="code">
+          <div class="thumb t2"><i class="bi bi-patch-check"></i></div>
+          <div class="body">
+            <h4>Python Essentials 1</h4>
+            <p>Formation Cisco Networking Academy : bases de la programmation en Python 3. Attestation obtenue en décembre 2026.</p>
+            <div class="tags"><span>Python 3</span><span>Cisco</span></div>
+            <a class="project-link" href="assets/certifications/python-essentials-1.pdf">Voir l'attestation (PDF) <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card reveal zoom" data-cat="sport">
+          <div class="thumb t4"><i class="bi bi-bicycle"></i></div>
+          <div class="body">
+            <h4>Saison cyclisme en club</h4>
+            <p>Sorties route et VTT en club tout au long de l'année : endurance, régularité et vie d'équipe.</p>
+            <div class="tags"><span>Vélo de route</span><span>VTT</span><span>Club</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
   <!-- Interests -->
-  <section id="interests" class="light-background">
+  <section id="interests">
     <div class="container">
       <div class="section-title reveal">
         <h2>Passions &amp; objectifs</h2>
@@ -153,7 +332,7 @@
   </section>
 
   <!-- Contact -->
-  <section id="contact">
+  <section id="contact" class="light-background">
     <div class="container">
       <div class="section-title reveal">
         <h2>Contact</h2>

@@ -13,6 +13,7 @@
 <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body data-page="trace">
+<script>(function(){try{var t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.body.setAttribute('data-theme',t);document.documentElement.style.colorScheme=t;}catch(e){}})();</script>
 <div id="progress"></div>
 <div id="glow"></div>
 <button class="theme-toggle" id="theme" aria-label="Changer de thème"><i class="bi bi-moon-stars"></i></button>
@@ -34,9 +35,10 @@
     <ul>
       <li><a href="index.html" data-section="hero"><i class="bi bi-house"></i><span>Accueil</span></a></li>
       <li><a href="index.html#about" data-section="about"><i class="bi bi-person"></i><span>À propos</span></a></li>
-      <li><a href="cv.html"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
-      <li><a href="portfolio.html" class="active"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
-      <li><a href="projets.html"><i class="bi bi-images"></i><span>Projets</span></a></li>
+      <li><a href="index.html#skills" data-section="skills"><i class="bi bi-bar-chart"></i><span>Compétences</span></a></li>
+      <li><a href="index.html#cv" data-section="cv"><i class="bi bi-file-earmark-text"></i><span>CV</span></a></li>
+      <li><a href="index.html#portfolio" class="active" data-section="portfolio"><i class="bi bi-award"></i><span>Portfolio</span></a></li>
+      <li><a href="index.html#projets" data-section="projets"><i class="bi bi-images"></i><span>Projets</span></a></li>
       <li><a href="index.html#interests" data-section="interests"><i class="bi bi-bicycle"></i><span>Passions</span></a></li>
       <li><a href="index.html#contact" data-section="contact"><i class="bi bi-envelope"></i><span>Contact</span></a></li>
     </ul>
@@ -46,7 +48,7 @@
 <main id="top-anchor">
   <section class="page-hero dark-background">
     <div class="container">
-      <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> <a href="portfolio.html">Portfolio</a> <span>/</span> Programmer</p>
+      <p class="crumbs"><a href="index.html">Accueil</a> <span>/</span> <a href="index.html#portfolio">Portfolio</a> <span>/</span> Programmer</p>
       <h2>Programmer – Ce site web</h2>
       <p class="sub">SAE14 : se présenter sur Internet</p>
     </div>
@@ -65,8 +67,8 @@
           <table>
             <thead><tr><th>Fichier</th><th>Rôle</th></tr></thead>
             <tbody>
-              <tr><td>index.html, cv.html, portfolio.html, projets.html</td><td>Pages principales, avec le même menu et le même pied de page</td></tr>
-              <tr><td>competence-*.html</td><td>Pages de traces de chaque compétence</td></tr>
+              <tr><td>index.html</td><td>Page principale : accueil, CV, portfolio, projets et contact, avec un menu latéral qui suit le défilement</td></tr>
+              <tr><td>competence-*.html</td><td>Pages de traces de chaque compétence, avec le même menu et le même pied de page</td></tr>
               <tr><td>assets/css/style.css</td><td>Mise en forme, thèmes clair et sombre, affichage adapté aux écrans</td></tr>
               <tr><td>assets/js/script.js</td><td>Menu mobile, thème, filtres des projets, fenêtre des mentions légales</td></tr>
             </tbody>
@@ -119,8 +121,8 @@ git push</code></pre>
         <p>J'ai découvert la construction complète d'un site, de la structure des pages à sa mise en ligne, et appris à organiser un code lisible en plusieurs fichiers.</p>
 
         <div class="trace-nav">
-          <a class="btn" href="portfolio.html"><i class="bi bi-arrow-left"></i> Retour au portfolio</a>
-          <a class="btn" href="projets.html">Voir les projets <i class="bi bi-arrow-right"></i></a>
+          <a class="btn" href="index.html#portfolio"><i class="bi bi-arrow-left"></i> Retour au portfolio</a>
+          <a class="btn" href="index.html#projets">Voir les projets <i class="bi bi-arrow-right"></i></a>
         </div>
       </div>
     </div>
