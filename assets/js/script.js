@@ -97,6 +97,7 @@
   var themeBtn = document.getElementById('theme');
   function setTheme(t){
     document.body.setAttribute('data-theme', t);
+    document.documentElement.style.colorScheme = t;
     themeBtn.firstElementChild.className = t === 'dark' ? 'bi bi-sun' : 'bi bi-moon-stars';
     try{ localStorage.setItem('theme', t); }catch(e){}
   }
